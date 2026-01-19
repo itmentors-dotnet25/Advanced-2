@@ -7,15 +7,24 @@ public class PerformanceTasks
     /// </summary>
     public void ReverseArray<T>(T[] array)
     {
-        throw new NotImplementedException();
-    }
+        if (array == null || array.Length <= 1) return;
+
+        Span<T> span = array.AsSpan();
+        span.Reverse();
+    } 
 
     /// <summary>
     /// Задание 3.2: Напишите метод, который суммирует элементы массива using Span.
     /// </summary>
     public int SumArray(Span<int> span)
     {
-        throw new NotImplementedException();
+
+        int sum = 0;
+        for (int i = 0; i < span.Length; i++)
+        {
+            sum += span[i];
+        }
+        return sum;
     }
 
     /// <summary>
@@ -23,11 +32,11 @@ public class PerformanceTasks
     /// </summary>
     public object BoxValue(int value)
     {
-        throw new NotImplementedException();
+        return value;
     }
 
     public int UnboxValue(object value)
     {
-        throw new NotImplementedException();
+        return (int)value;
     }
 }

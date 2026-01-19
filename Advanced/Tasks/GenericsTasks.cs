@@ -7,9 +7,16 @@ public class GenericsTasks
     /// Если коллекция пустая, возвращает default значение типа.
     /// В каждом задании используйте async/await.
     /// </summary>
-    public T GetFirstElement<T>(IEnumerable<T> collection)
+    public T? GetFirstElement<T>(IEnumerable<T> collection)
     {
-        throw new NotImplementedException();
+        if (collection.Any())
+        {
+            return collection.First();
+        }
+        else
+        {
+            return default;
+        }
     }
 
     /// <summary>
@@ -17,7 +24,11 @@ public class GenericsTasks
     /// </summary>
     public IEnumerable<T> Filter<T>(IEnumerable<T> collection, Func<T, bool> predicate)
     {
-        throw new NotImplementedException();
+        foreach (var item in collection)
+        {
+            if (predicate(item))
+                yield return item;
+        }
     }
 
     /// <summary>
@@ -25,10 +36,18 @@ public class GenericsTasks
     /// </summary>
     public void Swap<T>(ref T a, ref T b)
     {
-        throw new NotImplementedException();
+        T temp = a;
+
+        a = b;
+
+        b = temp;
     }
 
     /// <summary>
     /// Задание 1.4: Создайте generic интерфейс IComparable с методом CompareTo.
     /// </summary>
+    public interface IComparable<T>
+    {
+        T CompareTo(T other);
+    }
 }
