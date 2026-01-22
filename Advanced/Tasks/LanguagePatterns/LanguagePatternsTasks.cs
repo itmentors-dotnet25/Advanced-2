@@ -20,7 +20,17 @@ public class LanguagePatternsTasks
     /// </summary>
     public string GetObjectType(object obj)
     {
-        throw new NotImplementedException();
+        return obj switch
+        {
+            null => "null",
+            bool => "bool",
+            int => "int",
+            float => "float",
+            double => "double",
+            string => "string",
+            DateTime => "DateTime",
+            _ => "unknown"
+        };
     }
 
     /// <summary>
@@ -28,7 +38,12 @@ public class LanguagePatternsTasks
     /// </summary>
     public decimal CalculateShippingCost(string shippingType, decimal weight)
     {
-        throw new NotImplementedException();
+        return shippingType?.ToLowerInvariant() switch
+        {
+            "standard" => Math.Max(5m, weight * 1.5m),
+            "express" => Math.Max(10m, weight * 2.5m),
+            _ => throw new ArgumentException($"Unknown shipping type: {shippingType}", nameof(shippingType))
+        };
     }
 
     /// <summary>
@@ -41,6 +56,15 @@ public class LanguagePatternsTasks
     /// </summary>
     public string GetProductStatus(Product product)
     {
-        throw new NotImplementedException();
+        ArgumentNullException.ThrowIfNull(product);
+        
+        return product switch
+        {
+            { Price: <= 0 } => "Negative price",
+            { Price: > 100000 } => "Expensive price",
+            _ when product.Name.Contains("milk", StringComparison.OrdinalIgnoreCase)
+                => "It's milk",
+            _ => "Unknown"
+        };
     }
 }
