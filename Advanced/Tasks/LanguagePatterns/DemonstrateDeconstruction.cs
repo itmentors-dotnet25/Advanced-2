@@ -4,7 +4,7 @@ public class DemonstrateDeconstruction
 {
     public static void DeconstructPerson()
     {
-        var person = new Person("Goga", 30);
+        var person = new Person("Bob", 30);
 
         (string name, int age) = person;
 
