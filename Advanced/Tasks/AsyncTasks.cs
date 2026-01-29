@@ -6,42 +6,62 @@ public class AsyncTasks
     /// Задание 2.1: Напишите асинхронный метод, который имитирует загрузку данных.
     /// Используйте Task.Delay для имитации задержки.
     /// </summary>
-    public Task<string> LoadDataAsync()
+    /// <param name="cancellationToken"></param>
+    public async Task<string> LoadDataAsync(CancellationToken cancellationToken = default)
     {
-        throw new NotImplementedException();
+        await Task.Delay(5000, cancellationToken);
+
+        return "Data is loaded";
     }
 
     /// <summary>
     /// Задание 2.2: Напишите асинхронный метод, который загружает данные с тайм-аутом.
     /// Если операция превышает timeout, бросает TimeoutException.
     /// </summary>
-    public Task<string> LoadDataWithTimeoutAsync(TimeSpan timeout)
+    public async Task<string> LoadDataWithTimeoutAsync(TimeSpan timeout)
     {
-        throw new NotImplementedException();
+        using var cts = new CancellationTokenSource(timeout);
+
+        try
+        {
+            return await LoadDataAsync(cts.Token);
+        }
+        catch (OperationCanceledException) when (cts.Token.IsCancellationRequested)
+        {
+            throw new TimeoutException($"Timeout of {timeout} seconds exceeded");
+        }
     }
 
     /// <summary>
     /// Задание 2.3: Напишите метод, который выполняет несколько асинхронных операций параллельно
     /// и возвращает результат, когда все завершатся.
     /// </summary>
-    public Task<string[]> ExecuteParallelAsync(IEnumerable<Task<string>> tasks)
+    public async Task<string[]> ExecuteParallelAsync(IEnumerable<Task<string>> tasks)
     {
-        throw new NotImplementedException();
+        ArgumentNullException.ThrowIfNull(tasks);
+
+        return await Task.WhenAll(tasks);
     }
 
     /// <summary>
     /// Задание 2.4: Напишите метод, который поддерживает отмену операции через CancellationToken.
     /// </summary>
-    public Task<string> LoadDataWithCancellationAsync(CancellationToken cancellationToken)
+    public async Task<string> LoadDataWithCancellationAsync(CancellationToken cancellationToken = default)
     {
-        throw new NotImplementedException();
+        await Task.Delay(5000, cancellationToken);
+
+        cancellationToken.ThrowIfCancellationRequested();
+
+        return "Success";
     }
 
     /// <summary>
     /// Задание 2.5: Напишите метод, который использует ConfigureAwait(false) для избежания deadlock.
     /// </summary>
-    public Task<string> LoadDataConfigureAwaitAsync()
+    public async Task<string> LoadDataConfigureAwaitAsync()
     {
-        throw new NotImplementedException();
+        await Task.Delay(5000).ConfigureAwait(false);
+    
+        return "Success";
     }
 }
