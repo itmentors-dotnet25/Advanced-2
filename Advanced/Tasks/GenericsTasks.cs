@@ -40,8 +40,8 @@ public class GenericsTasks
     /// <summary>
     /// Задание 1.4: Создайте generic интерфейс IComparable с методом CompareTo.
     /// </summary>
-    public interface IComparable<T>
+    public interface IComparable<in T>
     {
-        T CompareTo(T compared);
+        int CompareTo(T compared);
     }
 }

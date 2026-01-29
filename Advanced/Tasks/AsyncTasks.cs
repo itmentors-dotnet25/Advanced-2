@@ -11,8 +11,6 @@ public class AsyncTasks
     {
         await Task.Delay(5000, cancellationToken);
 
-        cancellationToken.ThrowIfCancellationRequested();
-
         return "Data is loaded";
     }
 
