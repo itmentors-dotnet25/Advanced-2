@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\source\\repos\\Advanced-2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13271E6F-DAB2-43C3-AA9A-08313983EB1E}|Advanced.Tests\\Advanced.Tests.csproj|c:\\users\\dell\\source\\repos\\advanced-2\\advanced.tests\\tasks\\genericstaskstests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13271E6F-DAB2-43C3-AA9A-08313983EB1E}|Advanced.Tests\\Advanced.Tests.csproj|solutionrelative:advanced.tests\\tasks\\genericstaskstests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66054DD9-92D8-43C4-A8E3-3BF6E8C8A023}|Advanced\\Advanced.csproj|c:\\users\\dell\\source\\repos\\advanced-2\\advanced\\tasks\\genericstasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66054DD9-92D8-43C4-A8E3-3BF6E8C8A023}|Advanced\\Advanced.csproj|solutionrelative:advanced\\tasks\\genericstasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66054DD9-92D8-43C4-A8E3-3BF6E8C8A023}|Advanced\\Advanced.csproj|c:\\users\\dell\\source\\repos\\advanced-2\\advanced\\tasks\\asynctasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66054DD9-92D8-43C4-A8E3-3BF6E8C8A023}|Advanced\\Advanced.csproj|solutionrelative:advanced\\tasks\\asynctasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GenericsTasks.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\Advanced-2\\Advanced\\Tasks\\GenericsTasks.cs",
+              "RelativeDocumentMoniker": "Advanced\\Tasks\\GenericsTasks.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\Advanced-2\\Advanced\\Tasks\\GenericsTasks.cs*",
+              "RelativeToolTip": "Advanced\\Tasks\\GenericsTasks.cs*",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T08:21:39.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GenericsTasksTests.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\Advanced-2\\Advanced.Tests\\Tasks\\GenericsTasksTests.cs",
+              "RelativeDocumentMoniker": "Advanced.Tests\\Tasks\\GenericsTasksTests.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\Advanced-2\\Advanced.Tests\\Tasks\\GenericsTasksTests.cs",
+              "RelativeToolTip": "Advanced.Tests\\Tasks\\GenericsTasksTests.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T08:20:41.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AsyncTasks.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\Advanced-2\\Advanced\\Tasks\\AsyncTasks.cs",
+              "RelativeDocumentMoniker": "Advanced\\Tasks\\AsyncTasks.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\Advanced-2\\Advanced\\Tasks\\AsyncTasks.cs*",
+              "RelativeToolTip": "Advanced\\Tasks\\AsyncTasks.cs*",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T08:15:18.848Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
